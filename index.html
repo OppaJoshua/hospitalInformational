@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naparabang Hospital | Trusted Medical Professionals & Quality Healthcare</title>
+  <meta name="description"
+    content="Naparabang Hospital connects you with trusted medical professionals delivering compassionate, quality healthcare. Check doctor availability and book appointments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero" id="home">
+    <nav class="nav" id="navbar">
+      <a href="#home" class="logo" id="logo"><span class="logo-mark">✚</span> Naparabang Hospital</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#departments">Doctors</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Contact</a></li>
+      </ul>
+      <button type="button" class="btn btn-light" id="nav-cta" data-book>Book Now</button>
+      <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span></button>
+    </nav>
+
+    <div class="hero-inner">
+      <h1 class="hero-title">MEDICAL</h1>
+      <div class="hero-left">
+        <p>Compassionate care, advanced technology and a dedicated team — all focused on your wellbeing.</p>
+        <div class="mini-card" id="mini-card">
+          <img src="images/consult.jpg" alt="Doctors consulting a patient">
+          <div><strong>Online Consultation</strong><span>Talk to a doctor today</span></div>
+        </div>
+        <button type="button" class="btn btn-dark" id="hero-cta" data-book>Make Appointment</button>
+      </div>
+      <img class="hero-doctor" src="images/doctor.png" alt="Smiling female doctor with a stethoscope">
+      <div class="hero-right">
+        <p>We offer a wide range of medical services designed to keep you and your family healthy at every stage of
+          life.</p>
+        <button type="button" class="link-arrow" id="learn-more" data-open="about-modal">Learn more →</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="about-left">
+        <span class="tag">About Us</span>
+        <div class="big-number"><span id="counter-main" data-target="25">0</span>+</div>
+        <small>Years of experience</small>
+      </div>
+      <div class="about-right">
+        <h2>Trusted medical professionals united by innovation — delivering compassionate, quality healthcare.</h2>
+        <p>From preventive checkups to complex surgeries, our specialists work together to deliver precise diagnoses and
+          personalised treatment plans in a calm, modern environment.</p>
+        <ul class="about-points">
+          <li>24/7 emergency &amp; trauma care</li>
+          <li>Internationally accredited standards</li>
+          <li>Modern diagnostics &amp; 12 operating theatres</li>
+        </ul>
+        <button type="button" class="btn btn-outline" id="about-more" data-open="about-modal">Our story &amp; facilities</button>
+      </div>
+    </section>
+
+    <section class="section stats" id="stats">
+      <div class="stat-photo">
+        <img src="images/consult.jpg" alt="Medical consultation">
+      </div>
+      <div class="stat-cards">
+        <div class="stat">
+          <h3><span data-target="90">0</span>%</h3>
+          <p>Patient satisfaction rate</p>
+        </div>
+        <div class="stat">
+          <h3><span data-target="135">0</span>+</h3>
+          <p>Certified specialists</p>
+        </div>
+        <div class="stat">
+          <h3><span data-target="48">0</span>k</h3>
+          <p>Patients treated yearly</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="services-head">
+        <span class="tag">Our Services</span>
+        <h2>Comprehensive care, all under one roof</h2>
+        <p>Select a service to see what is included, typical duration and how to prepare.</p>
+      </div>
+      <div class="service-grid" id="service-grid"></div>
+    </section>
+
+    <section class="section departments" id="departments">
+      <div class="dept-head">
+        <div>
+          <span class="tag">Specialists</span>
+          <h2>Medicine department doctor availability and schedule</h2>
+        </div>
+        <div class="dept-controls">
+          <div class="tabs" id="tabs"></div>
+          <button class="avail-toggle active" id="avail-toggle" aria-label="Toggle available only">
+            <span class="avail-dot"></span>
+            Available only
+          </button>
+        </div>
+      </div>
+      <div class="schedule" id="schedule"></div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="gallery-head">
+        <div>
+          <span class="tag">Gallery</span>
+          <h2>A look inside our hospital</h2>
+        </div>
+        <div class="carousel-nav">
+          <button type="button" class="carousel-btn" id="gallery-prev" aria-label="Previous slide">←</button>
+          <button type="button" class="carousel-btn" id="gallery-next" aria-label="Next slide">→</button>
+        </div>
+      </div>
+      <div class="carousel" id="gallery-carousel" aria-roledescription="carousel" aria-label="Hospital gallery">
+        <div class="carousel-track" id="gallery-track">
+          <figure class="carousel-slide"><img src="images/surgery.jpg" alt="Surgeons in the operating room"><figcaption>Modern operating theatres</figcaption></figure>
+          <figure class="carousel-slide"><img src="images/team.jpg" alt="Surgical team at work"><figcaption>Our surgical team</figcaption></figure>
+          <figure class="carousel-slide"><img src="images/consult.jpg" alt="Doctor consultation"><figcaption>Personal consultations</figcaption></figure>
+          <figure class="carousel-slide"><img src="images/doc_emma.jpg" alt="Neonatal intensive care unit" style="object-position:center 40%"><figcaption>Neonatal intensive care</figcaption></figure>
+          <figure class="carousel-slide"><img src="images/doc_marcus.jpg" alt="Surgical corridor and pre-op area" style="object-position:center 30%"><figcaption>Surgical suite &amp; pre-op</figcaption></figure>
+        </div>
+      </div>
+      <div class="carousel-dots" id="gallery-dots"></div>
+    </section>
+    <section class="section location" id="location">
+      <div class="location-info">
+        <span class="tag">Find Us</span>
+        <h2>Visit Naparabang Hospital</h2>
+        <ul class="info-list">
+          <li><strong>Address</strong><span>128 Rizal Avenue, Poblacion, Metro Manila, Philippines 1000</span></li>
+          <li><strong>Emergency (24/7)</strong><a href="tel:+6328123456">+63 2 8123 4567</a></li>
+          <li><strong>Appointments</strong><a href="tel:+639171234567">+63 917 123 4567</a></li>
+          <li><strong>Email</strong><a href="mailto:care@naparabanghospital.example">care@naparabanghospital.example</a></li>
+        </ul>
+        <div class="hours">
+          <div><span>Emergency</span><b>24 hours</b></div>
+          <div><span>Outpatient clinics</span><b>Mon – Sat · 7:00 – 18:00</b></div>
+          <div><span>Visiting hours</span><b>Daily · 10:00 – 20:00</b></div>
+        </div>
+        <div class="location-actions">
+          <a class="btn btn-dark" id="directions-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rizal+Avenue+Manila">Get directions</a>
+          <button type="button" class="btn btn-outline" data-book>Book appointment</button>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Naparabang Hospital location map" loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=120.9700%2C14.5900%2C120.9950%2C14.6100&amp;layer=mapnik&amp;marker=14.6000%2C120.9822"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <span class="logo"><span class="logo-mark">✚</span> Naparabang Hospital</span>
+        <p class="footer-about">Compassionate, quality healthcare for every stage of life since 1998.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#departments">Doctors</a></li>
+          <li><a href="#location">Location</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>128 Rizal Avenue, Metro Manila</li>
+          <li><a href="tel:+6328123456">Emergency: +63 2 8123 4567</a></li>
+          <li><a href="mailto:care@naparabanghospital.example">care@naparabanghospital.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">© <span id="year"></span> Naparabang Hospital. All rights reserved.</p>
+  </footer>
+
+  <!-- Booking modal -->
+  <div class="modal" id="book-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="book-title">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div id="book-form-view">
+        <span class="tag">Appointment</span>
+        <h3 id="book-title">Book an appointment</h3>
+        <form id="book-form" novalidate>
+          <div class="form-row">
+            <label>Full name<input type="text" id="f-name" required placeholder="Juan Dela Cruz"></label>
+            <label>Phone<input type="tel" id="f-phone" required placeholder="+63 9xx xxx xxxx"></label>
+          </div>
+          <label>Email<input type="email" id="f-email" required placeholder="you@example.com"></label>
+          <div class="form-row">
+            <label>Department<select id="f-dept"></select></label>
+            <label>Doctor<select id="f-doctor"></select></label>
+          </div>
+          <div class="form-row">
+            <label>Date<input type="date" id="f-date" required></label>
+            <label>Time<select id="f-time"></select></label>
+          </div>
+          <label>Reason for visit (optional)<textarea id="f-notes" rows="2" placeholder="Briefly describe your symptoms or request"></textarea></label>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button type="submit" class="btn btn-dark" id="book-submit">Confirm appointment</button>
+        </form>
+      </div>
+      <div id="book-success-view" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Appointment requested</h3>
+        <p class="success-sub">Reference <b id="s-ref"></b>. We will confirm by phone or email shortly.</p>
+        <dl class="summary" id="s-summary"></dl>
+        <button type="button" class="btn btn-dark" data-close>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Service modal -->
+  <div class="modal" id="service-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="service-title">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div id="service-body"></div>
+    </div>
+  </div>
+
+  <!-- About modal -->
+  <div class="modal" id="about-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog modal-wide" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <span class="tag">About Naparabang Hospital</span>
+      <h3 id="about-title">Caring for our community since 1998</h3>
+      <p class="modal-lead">Naparabang Hospital began as a 40-bed community clinic and has grown into a 450-bed multi-specialty centre serving nearly 48,000 patients every year.</p>
+      <div class="about-grid">
+        <div><h4>Our mission</h4><p>To deliver safe, compassionate and affordable care, guided by evidence and respect for every patient.</p></div>
+        <div><h4>Our vision</h4><p>To be the region's most trusted hospital for clinical excellence and patient experience.</p></div>
+        <div><h4>Values</h4><p>Compassion, integrity, teamwork, continuous improvement and accountability.</p></div>
+      </div>
+      <div class="about-facts">
+        <div><b>450</b><span>Beds</span></div>
+        <div><b>12</b><span>Operating theatres</span></div>
+        <div><b>135+</b><span>Specialists</span></div>
+        <div><b>24/7</b><span>Emergency</span></div>
+      </div>
+      <h4>Facilities &amp; technology</h4>
+      <ul class="check-list">
+        <li>3T MRI, 128-slice CT and digital X-ray</li>
+        <li>Cardiac cath lab and intensive care units (adult, paediatric, neonatal)</li>
+        <li>Robotic-assisted and minimally invasive surgery</li>
+        <li>In-house laboratory with 24-hour results for urgent tests</li>
+        <li>Pharmacy, patient lounge, cafe and prayer room</li>
+      </ul>
+      <h4>Accreditation &amp; insurance</h4>
+      <p>Accredited for quality and patient safety by national and international bodies. We accept major HMOs and private insurance; our billing desk can verify coverage before your visit.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-dark" data-book>Book appointment</button>
+        <a class="btn btn-outline" href="#location" data-close>View location</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
